@@ -1,0 +1,32 @@
+.mobile-ticker {
+  animation: revealUp 0.85s 0.18s ease both;
+  background: var(--gold-bright);
+  color: var(--navy);
+  height: 38px;
+  margin: 16px -24px;
+  overflow: hidden;
+}
+
+.ticker-track {
+  align-items: center;
+  animation: tickerScroll 22s linear infinite;
+  display: flex;
+  height: 100%;
+  white-space: nowrap;
+  width: max-content;
+}
+
+.ticker-track span {
+  font-size: 0.72rem;
+  font-weight: 900;
+  padding: 0 18px;
+  position: relative;
+  text-transform: uppercase;
+}
+
+.ticker-track span::after {
+  color: rgba(10, 29, 46, 0.38);
+  content: "/";
+  position: absolute;
+  right: -4px;
+}

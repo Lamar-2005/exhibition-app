@@ -1,0 +1,33 @@
+.bottom-nav {
+  animation: revealUp 0.8s 0.45s ease both;
+  align-items: center;
+  background: rgba(7, 21, 37, 0.88);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  bottom: 18px;
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(4, 1fr);
+  left: 20px;
+  padding: 6px;
+  position: absolute;
+  right: 20px;
+  z-index: 4;
+}
+
+.bottom-nav button {
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.72rem;
+  font-weight: 900;
+  min-height: 42px;
+  text-transform: uppercase;
+}
+
+.bottom-nav .active {
+  background: var(--gold-bright);
+  color: var(--navy);
+}

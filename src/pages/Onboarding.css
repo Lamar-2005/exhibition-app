@@ -1,0 +1,120 @@
+.compact {
+  margin-bottom: 22px;
+}
+
+.motion-poster {
+  animation: revealUp 0.85s 0.1s ease both;
+  height: 326px;
+  position: relative;
+}
+
+.poster-frame {
+  animation: spinSlow 24s linear infinite;
+  border: 1px dashed rgba(231, 197, 127, 0.46);
+  border-radius: 50%;
+  height: 244px;
+  position: absolute;
+  right: 18px;
+  top: 28px;
+  width: 244px;
+}
+
+.poster-img {
+  border: 1px solid rgba(231, 197, 127, 0.44);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.34);
+  object-fit: cover;
+  position: absolute;
+}
+
+.poster-one {
+  animation: posterFloat 5.2s ease-in-out infinite;
+  border-radius: 12px;
+  height: 218px;
+  left: 0;
+  top: 26px;
+  transform: rotate(-7deg);
+  width: 246px;
+}
+
+.poster-two {
+  animation: posterFloatAlt 5.4s ease-in-out infinite;
+  border-radius: 999px 999px 16px 16px;
+  height: 174px;
+  right: 0;
+  top: 124px;
+  transform: rotate(8deg);
+  width: 184px;
+}
+
+.motion-poster .rotating-disc {
+  right: 128px;
+  top: 198px;
+  width: 116px;
+}
+
+.copy-block {
+  animation: revealUp 0.85s 0.22s ease both;
+  margin-top: 6px;
+}
+
+.copy-block h2 {
+  font-size: 2.45rem;
+  line-height: 0.94;
+  margin: 14px 0;
+}
+
+.copy-block p:not(.eyebrow) {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+
+.mini-stats {
+  animation: revealUp 0.85s 0.34s ease both;
+  border: 1px solid rgba(231, 197, 127, 0.22);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 22px;
+}
+
+.mini-stats article {
+  background: rgba(255, 255, 255, 0.08);
+  border-right: 1px solid rgba(231, 197, 127, 0.18);
+  min-height: 88px;
+  padding: 14px;
+}
+
+.mini-stats article:last-child {
+  border-right: 0;
+}
+
+.mini-stats strong {
+  color: var(--gold-bright);
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.mini-stats span {
+  color: rgba(255, 255, 255, 0.68);
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 900;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 390px) {
+  .motion-poster {
+    height: 302px;
+  }
+
+  .poster-one {
+    width: 222px;
+  }
+
+  .copy-block h2 {
+    font-size: 2.1rem;
+  }
+}
