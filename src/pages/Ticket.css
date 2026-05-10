@@ -1,0 +1,212 @@
+.ticket-header {
+  animation: revealUp 0.8s ease both;
+  align-items: flex-start;
+  display: flex;
+  gap: 14px;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.ticket-header h2 {
+  font-size: 2.1rem;
+  line-height: 0.94;
+  margin: 14px 0 18px;
+}
+
+.ticket-close {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.82);
+  flex: 0 0 auto;
+  font-size: 0.72rem;
+  font-weight: 900;
+  min-height: 38px;
+  padding: 0 14px;
+  text-transform: uppercase;
+}
+
+.digital-ticket {
+  animation: revealUp 0.85s 0.12s ease both;
+  background:
+    radial-gradient(circle at 84% 8%, rgba(231, 197, 127, 0.26), transparent 32%),
+    rgba(10, 29, 46, 0.58);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(231, 197, 127, 0.34);
+  border-radius: 18px;
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.28);
+  min-height: 470px;
+  overflow: hidden;
+  padding: 20px;
+  position: relative;
+}
+
+.digital-ticket::before,
+.digital-ticket::after {
+  background: var(--navy);
+  border: 1px solid rgba(231, 197, 127, 0.32);
+  border-radius: 50%;
+  content: "";
+  height: 34px;
+  position: absolute;
+  top: 47%;
+  width: 34px;
+}
+
+.digital-ticket::before {
+  left: -18px;
+}
+
+.digital-ticket::after {
+  right: -18px;
+}
+
+.ticket-top {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+}
+
+.ticket-top img {
+  background: rgba(10, 29, 46, 0.72);
+  border: 1px solid rgba(231, 197, 127, 0.38);
+  border-radius: 14px;
+  height: 52px;
+  padding: 11px;
+  width: 52px;
+}
+
+.ticket-top span,
+.ticket-number span {
+  color: var(--gold-bright);
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.ticket-top strong {
+  display: block;
+  font-size: 1.18rem;
+  line-height: 1;
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+.ticket-main {
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.28);
+  border-top: 1px dashed rgba(255, 255, 255, 0.28);
+  margin: 22px 0;
+  padding: 22px 0;
+}
+
+.ticket-main p {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.ticket-main h1 {
+  font-size: 2.35rem;
+  line-height: 0.92;
+  margin: 0 0 18px;
+}
+
+.ticket-meta {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.ticket-meta span {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.66rem;
+  font-weight: 900;
+  min-height: 42px;
+  padding: 9px 8px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.qr-panel {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  min-height: 150px;
+  position: relative;
+}
+
+.fake-qr {
+  background: #f7f0df;
+  border: 10px solid #f7f0df;
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(5, 1fr);
+  height: 128px;
+  width: 128px;
+}
+
+.fake-qr span {
+  background: var(--navy);
+}
+
+.fake-qr span:nth-child(2n),
+.fake-qr span:nth-child(7),
+.fake-qr span:nth-child(13),
+.fake-qr span:nth-child(21) {
+  background: var(--gold);
+}
+
+.qr-panel .rotating-disc {
+  position: relative;
+  right: auto;
+  top: auto;
+  width: 118px;
+}
+
+.ticket-number {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ticket-number strong {
+  font-size: 0.95rem;
+  letter-spacing: 0;
+}
+
+.ticket-access {
+  animation: revealUp 0.85s 0.26s ease both;
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(3, 1fr);
+  padding-bottom: 78px;
+}
+
+.ticket-access article {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(231, 197, 127, 0.2);
+  min-height: 92px;
+  padding: 13px;
+}
+
+.ticket-access span {
+  color: var(--gold-bright);
+  font-size: 0.74rem;
+  font-weight: 900;
+}
+
+.ticket-access p {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.74rem;
+  font-weight: 900;
+  line-height: 1.25;
+  margin: 18px 0 0;
+  text-transform: uppercase;
+}

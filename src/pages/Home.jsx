@@ -11,7 +11,7 @@ const events = [
   { code: '03', title: 'Sustainable Production', place: 'Studio C', time: '8:00 PM' },
 ];
 
-function Home() {
+function Home({ activeScreen, onNavigate }) {
   return (
     <AmbientStage className="home-screen">
       <div className="home-top">
@@ -56,7 +56,7 @@ function Home() {
         ))}
       </section>
 
-      <BottomNav />
+      <BottomNav activeScreen={activeScreen} onNavigate={onNavigate} />
     </AmbientStage>
   );
 }
