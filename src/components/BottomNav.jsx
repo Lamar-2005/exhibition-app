@@ -5,7 +5,7 @@ const navItems = [
   { label: 'Home', screen: 'Home' },
   { label: 'Pass', screen: 'Ticket' },
   { label: 'Alerts', screen: 'Notifications' },
-  { label: 'More', screen: 'Home' },
+  { label: 'Details', screen: 'EventDetails' },
 ];
 
 function BottomNav({ activeScreen = 'Home', onNavigate = () => {} }) {

@@ -37,11 +37,23 @@
 
 .grid-field {
   background:
-    linear-gradient(rgba(231, 197, 127, 0.12) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(231, 197, 127, 0.12) 1px, transparent 1px),
+    repeating-linear-gradient(90deg, rgba(231, 197, 127, 0.16) 0 18px, transparent 18px 34px),
+    repeating-linear-gradient(0deg, rgba(231, 197, 127, 0.13) 0 18px, transparent 18px 34px),
     linear-gradient(90deg, rgba(10, 29, 46, 0.94), rgba(10, 29, 46, 0.72), rgba(10, 29, 46, 0.98));
-  background-size: 86px 86px, 86px 86px, auto;
+  background-position: 0 86px, 86px 0, 0 0;
+  background-size: 86px 1px, 1px 86px, auto;
   z-index: -4;
+}
+
+.grid-field::after {
+  animation: threadDrift 8s linear infinite;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 22px, rgba(255, 255, 255, 0.13) 22px 26px, transparent 26px 48px),
+    repeating-linear-gradient(0deg, transparent 0 26px, rgba(231, 197, 127, 0.1) 26px 30px, transparent 30px 54px);
+  background-size: 118px 1px, 1px 118px;
+  content: "";
+  inset: 0;
+  position: absolute;
 }
 
 .grain {
@@ -52,12 +64,12 @@
 }
 
 .scan-line {
-  background: rgba(255, 255, 255, 0.23);
   position: absolute;
   z-index: -1;
 }
 
 .scan-one {
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.3) 0 22px, transparent 22px 38px);
   bottom: 96px;
   height: 1px;
   left: 0;
@@ -67,12 +79,22 @@
 }
 
 .scan-two {
+  background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.3) 0 22px, transparent 22px 38px);
   bottom: 0;
   right: 74px;
   top: 0;
   transform-origin: top;
   width: 1px;
   animation: verticalGrow 1.3s 0.12s ease both;
+}
+
+@keyframes threadDrift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-86px, -86px, 0);
+  }
 }
 
 @media (max-width: 390px) {

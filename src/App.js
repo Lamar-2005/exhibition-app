@@ -8,8 +8,9 @@ import Login from './pages/Login';
 import Home from './pages/Home';
 import Ticket from './pages/Ticket';
 import Notifications from './pages/Notifications';
+import EventDetails from './pages/EventDetails';
 
-const screens = ['Splash', 'Onboarding', 'Login', 'Home', 'Ticket', 'Notifications'];
+const screens = ['Splash', 'Onboarding', 'Login', 'Home', 'Ticket', 'Notifications', 'EventDetails'];
 
 const screenFromHash = () => {
   const hash = window.location.hash.replace('#', '').toLowerCase();
@@ -51,6 +52,7 @@ export default function App() {
         {!isLoading && activeScreen === 'Home' && <Home activeScreen={activeScreen} onNavigate={changeScreen} />}
         {!isLoading && activeScreen === 'Ticket' && <Ticket activeScreen={activeScreen} onNavigate={changeScreen} />}
         {!isLoading && activeScreen === 'Notifications' && <Notifications activeScreen={activeScreen} onNavigate={changeScreen} />}
+        {!isLoading && activeScreen === 'EventDetails' && <EventDetails activeScreen={activeScreen} onNavigate={changeScreen} />}
       </div>
       {!isLoading && <ScreenTabs screens={screens} activeScreen={activeScreen} onChange={changeScreen} />}
     </main>

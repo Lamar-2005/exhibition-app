@@ -141,11 +141,14 @@
 
 .feed-card {
   align-items: center;
+  color: #fff;
   display: flex;
   gap: 15px;
   margin-bottom: 10px;
   min-height: 78px;
   padding: 14px;
+  text-align: left;
+  width: 100%;
 }
 
 .feed-card > * {

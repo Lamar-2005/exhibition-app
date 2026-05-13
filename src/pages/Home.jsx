@@ -46,13 +46,13 @@ function Home({ activeScreen, onNavigate }) {
           <span>Now</span>
         </div>
         {events.map((event) => (
-          <article className="feed-card" key={event.title}>
+          <button className="feed-card" key={event.title} onClick={() => onNavigate('EventDetails')} type="button">
             <strong>{event.code}</strong>
             <div>
               <h4>{event.title}</h4>
               <p>{event.place} - {event.time}</p>
             </div>
-          </article>
+          </button>
         ))}
       </section>
 
